@@ -1,0 +1,299 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ===========================================================================
+   WorkNexa Ltd — Premium dark-first design system
+   - Deep near-black background
+   - Subtle indigo / violet / cyan accents
+   - Soft gradients, minimal borders, glass cards
+   ========================================================================== */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-mono);
+
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+}
+
+:root {
+  --radius: 0.75rem;
+
+  /* Light theme (rarely used — WorkNexa is dark-first) */
+  --background: oklch(0.99 0.002 240);
+  --foreground: oklch(0.18 0.02 250);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.02 250);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.02 250);
+  --primary: oklch(0.55 0.22 277);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.96 0.01 240);
+  --secondary-foreground: oklch(0.22 0.02 250);
+  --muted: oklch(0.96 0.01 240);
+  --muted-foreground: oklch(0.52 0.02 250);
+  --accent: oklch(0.94 0.02 270);
+  --accent-foreground: oklch(0.25 0.04 277);
+  --destructive: oklch(0.58 0.24 27);
+  --border: oklch(0.91 0.01 240);
+  --input: oklch(0.91 0.01 240);
+  --ring: oklch(0.55 0.22 277);
+  --chart-1: oklch(0.55 0.22 277);
+  --chart-2: oklch(0.65 0.16 220);
+  --chart-3: oklch(0.7 0.18 200);
+  --chart-4: oklch(0.6 0.22 320);
+  --chart-5: oklch(0.7 0.2 80);
+
+  --sidebar: oklch(0.99 0.002 240);
+  --sidebar-foreground: oklch(0.18 0.02 250);
+  --sidebar-primary: oklch(0.55 0.22 277);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.94 0.02 270);
+  --sidebar-accent-foreground: oklch(0.25 0.04 277);
+  --sidebar-border: oklch(0.91 0.01 240);
+  --sidebar-ring: oklch(0.55 0.22 277);
+}
+
+.dark {
+  /* WorkNexa signature dark theme */
+  --background: oklch(0.13 0.02 264);
+  --foreground: oklch(0.97 0.005 250);
+
+  --card: oklch(0.16 0.025 264);
+  --card-foreground: oklch(0.97 0.005 250);
+
+  --popover: oklch(0.15 0.025 264);
+  --popover-foreground: oklch(0.97 0.005 250);
+
+  --primary: oklch(0.62 0.22 277);
+  --primary-foreground: oklch(0.99 0 0);
+
+  --secondary: oklch(0.22 0.03 264);
+  --secondary-foreground: oklch(0.97 0.005 250);
+
+  --muted: oklch(0.2 0.025 264);
+  --muted-foreground: oklch(0.7 0.02 260);
+
+  --accent: oklch(0.26 0.06 277);
+  --accent-foreground: oklch(0.97 0.01 270);
+
+  --destructive: oklch(0.7 0.2 22);
+
+  --border: oklch(1 0 0 / 8%);
+  --input: oklch(1 0 0 / 10%);
+  --ring: oklch(0.62 0.22 277);
+
+  --chart-1: oklch(0.62 0.22 277);
+  --chart-2: oklch(0.7 0.18 220);
+  --chart-3: oklch(0.75 0.16 200);
+  --chart-4: oklch(0.65 0.22 320);
+  --chart-5: oklch(0.7 0.2 80);
+
+  --sidebar: oklch(0.15 0.02 264);
+  --sidebar-foreground: oklch(0.97 0.005 250);
+  --sidebar-primary: oklch(0.62 0.22 277);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.22 0.03 264);
+  --sidebar-accent-foreground: oklch(0.97 0.01 270);
+  --sidebar-border: oklch(1 0 0 / 8%);
+  --sidebar-ring: oklch(0.62 0.22 277);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01", "ss03";
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /* Selection */
+  ::selection {
+    background: oklch(0.62 0.22 277 / 30%);
+    color: oklch(0.99 0 0);
+  }
+
+  /* Focus-visible */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: oklch(0.3 0.03 264 / 50%);
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: oklch(0.4 0.04 264 / 70%);
+    background-clip: content-box;
+  }
+}
+
+@layer utilities {
+  /* Container */
+  .wn-container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Glass card */
+  .wn-glass {
+    background: linear-gradient(
+      180deg,
+      oklch(1 0 0 / 4%) 0%,
+      oklch(1 0 0 / 1%) 100%
+    );
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  /* Subtle grid background */
+  .wn-grid-bg {
+    background-image:
+      linear-gradient(to right, oklch(1 0 0 / 4%) 1px, transparent 1px),
+      linear-gradient(to bottom, oklch(1 0 0 / 4%) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  /* Radial spotlight */
+  .wn-spotlight {
+    background: radial-gradient(
+      60% 50% at 50% 0%,
+      oklch(0.62 0.22 277 / 18%) 0%,
+      transparent 70%
+    );
+  }
+
+  /* Gradient text */
+  .wn-gradient-text {
+    background: linear-gradient(135deg, oklch(0.75 0.18 277) 0%, oklch(0.7 0.16 220) 50%, oklch(0.78 0.14 200) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  /* Animated workflow rail */
+  .wn-rail {
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      oklch(0.62 0.22 277 / 60%) 50%,
+      transparent 100%
+    );
+  }
+
+  /* Pulse along rail */
+  @keyframes wn-pulse {
+    0% { transform: translateX(-100%); opacity: 0; }
+    20% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { transform: translateX(200%); opacity: 0; }
+  }
+  .wn-pulse {
+    animation: wn-pulse 3.6s ease-in-out infinite;
+  }
+
+  @keyframes wn-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+  .wn-float {
+    animation: wn-float 6s ease-in-out infinite;
+  }
+
+  @keyframes wn-fade-up {
+    0% { opacity: 0; transform: translateY(12px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  .wn-fade-up {
+    animation: wn-fade-up 0.6s ease-out both;
+  }
+
+  /* Conic shimmer for badges */
+  @keyframes wn-shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+  .wn-shimmer {
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      oklch(1 0 0 / 12%) 50%,
+      transparent 100%
+    );
+    background-size: 200% 100%;
+    animation: wn-shimmer 2.5s linear infinite;
+  }
+}
